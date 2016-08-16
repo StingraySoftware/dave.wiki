@@ -13,4 +13,7 @@ The project involves building an integrated graphical environment for visual ins
 |[DAVE-4](https://timelab.atlassian.net/browse/DAVE-4)      | are neat      |   
 |[DAVE-4](https://timelab.atlassian.net/browse/DAVE-4)      | are neat      |   
 |[DAVE-4](https://timelab.atlassian.net/browse/DAVE-4)      | are neat      |   
+|[DAVE-4](https://timelab.atlassian.net/browse/DAVE-4)      | are neat      | 
 |[DAVE-4](https://timelab.atlassian.net/browse/DAVE-4)      | are neat      |   
+|[DAVE-4](https://timelab.atlassian.net/browse/DAVE-4)      | are neat      |   
+|[DAVE-4](https://timelab.atlassian.net/browse/DAVE-4)      | are neat      |     
