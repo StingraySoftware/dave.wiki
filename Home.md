@@ -3,8 +3,8 @@
 ### Abstract 
 The project involves building an integrated graphical environment for visual inspection filtering of time-series for astronomy . With the progress of data science industry, it is very crucial to have advances in data visualization tools.Most of the existing tools for data analysis lack in efficient data exploration due to lack of graphical user interface . Displaying data graphically in form of plots, helps in quickly viewing the most important aspects of the given data and helps in finding the patterns and trends hidden in the Data . Project involves performing series of operations on the data , and produce interactive plots out of it , for analysis .
 
+<br/>
 ###  Issues Solved
-
 
 | Issue-ID        | Brief Description          |
 | ------------- |-------------  | 
@@ -29,9 +29,9 @@ The project involves building an integrated graphical environment for visual ins
 |[DAVE-25](https://timelab.atlassian.net/browse/DAVE-25)      | Clear filtering ranges   |  
 |[DAVE-26](https://timelab.atlassian.net/browse/DAVE-26)      | Adjust slider ranges to data     |  
 |[DAVE-27](https://timelab.atlassian.net/browse/DAVE-27)      | Dynamical Spectrum - 3D plot in 2D    |  
-|  **Partially Solved **    |     |  
-|[DAVE-11](https://timelab.atlassian.net/browse/DAVE-11)      | Dynamical Spectrum - 3D plot in 2D    |  
-|[DAVE-15](https://timelab.atlassian.net/browse/DAVE-15)      | Dynamical Spectrum - 3D plot in 2D    |  
-|[DAVE-28](https://timelab.atlassian.net/browse/DAVE-28)      | Dynamical Spectrum - 3D plot in 2D    |  
+| **Partially Solved**    |                        |  
+|[DAVE-11](https://timelab.atlassian.net/browse/DAVE-11)      | Add packager for application   |  
+|[DAVE-15](https://timelab.atlassian.net/browse/DAVE-15)      |Automate Python tests   |  
+|[DAVE-28](https://timelab.atlassian.net/browse/DAVE-28)      |Multi plot visualization    |  
 
 ***
