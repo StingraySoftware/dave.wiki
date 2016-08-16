@@ -8,7 +8,7 @@ The project involves building an integrated graphical environment for visual ins
 
 | Issue-ID        | Brief Description          |
 | ------------- |-------------  | 
-|** Completely Solved **    |    |
+|**Completely Solved**   |    |
 | [DAVE-3](https://timelab.atlassian.net/browse/DAVE-3)      |As a user I should be able to install the dependencies of the application     | 
 | [DAVE-4](https://timelab.atlassian.net/browse/DAVE-4)      |As an astronomer; I want to plot the light curve given as input a table with two columns of numbers: Time, Count Rate; so that I can visualise the count rate level and variability with time.       |  
 |[DAVE-5](https://timelab.atlassian.net/browse/DAVE-5)      | As an astronomer; I want to plot the light curve given as input a table with three columns of numbers: Time, Count Rate, Error on Count Rate; so that I can visualise the count rate level and variability with time and check if it is significant.      |   
@@ -29,7 +29,9 @@ The project involves building an integrated graphical environment for visual ins
 |[DAVE-25](https://timelab.atlassian.net/browse/DAVE-25)      | Clear filtering ranges   |  
 |[DAVE-26](https://timelab.atlassian.net/browse/DAVE-26)      | Adjust slider ranges to data     |  
 |[DAVE-27](https://timelab.atlassian.net/browse/DAVE-27)      | Dynamical Spectrum - 3D plot in 2D    |  
-|[DAVE-27](https://timelab.atlassian.net/browse/DAVE-27)      | Dynamical Spectrum - 3D plot in 2D    |  
-|[DAVE-27](https://timelab.atlassian.net/browse/DAVE-27)      | Dynamical Spectrum - 3D plot in 2D    |  
+|  **Partially Solved **    |     |  
+|[DAVE-11](https://timelab.atlassian.net/browse/DAVE-11)      | Dynamical Spectrum - 3D plot in 2D    |  
+|[DAVE-15](https://timelab.atlassian.net/browse/DAVE-15)      | Dynamical Spectrum - 3D plot in 2D    |  
+|[DAVE-28](https://timelab.atlassian.net/browse/DAVE-28)      | Dynamical Spectrum - 3D plot in 2D    |  
 
 ***
