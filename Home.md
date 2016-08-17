@@ -1,10 +1,22 @@
 # An integrated graphical environment for visual inspection and filtering of time-series for astronomy
 
 ### Abstract 
-The project involves building an integrated graphical environment for visual inspection filtering of time-series for astronomy . With the progress of data science industry, it is very crucial to have advances in data visualization tools.Most of the existing tools for data analysis lack in efficient data exploration due to lack of graphical user interface . Displaying data graphically in form of plots, helps in quickly viewing the most important aspects of the given data and helps in finding the patterns and trends hidden in the Data . Project involves performing series of operations on the data , and produce interactive plots out of it , for analysis .
+This The project involves building an integrated graphical environment for visual inspection filtering of time-series for astronomy . With the progress of data science industry, it is very crucial to have advances in data visualization tools.Most of the existing tools for data analysis lack in efficient data exploration due to lack of graphical user interface . Displaying data graphically in form of plots, helps in quickly viewing the most important aspects of the given data and helps in finding the patterns and trends hidden in the Data . Project involves performing series of operations on the data , and produce interactive plots out of it , for analysis .
+
+The project was done as a part of GSOC-16 programme .
+
+<br/>
+
+### Installations 
+* Clone the project : `git clone https://github.com/StingraySoftware/dave`
+
+* Install a Python virtual env and a compatible version of node: ` source src/main/resources/bash/setup_dev_env.bash`
+
+* Run the application  : `src/main/resources/bash/run_gui.bash`
 
 <br/>
 ###  Issues Solved
+Following are the salient features that I implemented during the course of Gsoc Programme . Majority of them are already complete and merged , while few of them needs further improvements . 
 
 | Issue-ID        | Brief Description          |
 | ------------- |-------------  | 
@@ -35,3 +47,10 @@ The project involves building an integrated graphical environment for visual ins
 |[DAVE-28](https://timelab.atlassian.net/browse/DAVE-28)      |Multi plot visualization    |  
 
 ***
+### Personal Experience 
+Taking part in Gsoc and working on this project gave me tremendous learning opportunity and helped me to  expand my horizon . Thanks to Gsoc and Timelabs for giving me this amazing opportunity .Working on this project not only helped me to improve software development skills but also helped me in improving my work-management skills . The fact that my work will be used by great astronomers of the world , further motivates me to work harder on this project .
+
+### Contributors 
+Danish Sodhi dsodhi95@gmail.com <br/>
+Paul Balm paul@timelabtechnologies.com <br/>
+Simone Migliari simo@timelabtechnologies.com <br/>
