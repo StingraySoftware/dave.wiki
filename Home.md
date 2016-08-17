@@ -15,6 +15,9 @@ The project was done as a part of GSOC-16 programme .
 * Run the application  : `src/main/resources/bash/run_gui.bash`
 
 <br/>
+### Important Links 
+[Link to source code ](https://github.com/StingraySoftware/dave)<br/>
+[Link to commits](https://github.com/StingraySoftware/dave/commits/master?author=crystal95)
 ###  Issues Solved
 Following are the salient features that I implemented during the course of Gsoc Programme . Majority of them are already complete and merged , while few of them needs further improvements . 
 
