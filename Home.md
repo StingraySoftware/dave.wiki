@@ -5,16 +5,14 @@ This The project involves building an integrated graphical environment for visua
 
 The project was done as a part of GSOC-16 programme .
 
-<br/>
 
 ### Installations 
-* Clone the project : `git clone https://github.com/StingraySoftware/dave`
+* Clone the project :<br/> `git clone https://github.com/StingraySoftware/dave`
 
-* Install a Python virtual env and a compatible version of node: ` source src/main/resources/bash/setup_dev_env.bash`
+* Install a Python virtual env and a compatible version of node: <br/> ` source src/main/resources/bash/setup_dev_env.bash`
 
-* Run the application  : `src/main/resources/bash/run_gui.bash`
+* Run the application  : <br/> `src/main/resources/bash/run_gui.bash`
 
-<br/>
 ### Important Links 
 [Link to source code ](https://github.com/StingraySoftware/dave)<br/>
 [Link to commits](https://github.com/StingraySoftware/dave/commits/master?author=crystal95)
