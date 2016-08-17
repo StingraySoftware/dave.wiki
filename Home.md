@@ -52,6 +52,6 @@ Following are the salient features that I implemented during the course of Gsoc 
 Taking part in Gsoc and working on this project gave me tremendous learning opportunity and helped me to  expand my horizon . Thanks to Gsoc and Timelabs for giving me this amazing opportunity .Working on this project not only helped me to improve software development skills but also helped me in improving my work-management skills . The fact that my work will be used by great astronomers of the world , further motivates me to work harder on this project .
 
 ### Contributors 
-Danish Sodhi dsodhi95@gmail.com <br/>
-Paul Balm paul@timelabtechnologies.com <br/>
+Danish Sodhi    dsodhi95@gmail.com <br/>
+Paul Balm       paul@timelabtechnologies.com <br/>
 Simone Migliari simo@timelabtechnologies.com <br/>
