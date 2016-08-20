@@ -18,7 +18,7 @@ Initial prototype included the following functionalities.
 * Clearing the graph.<br/>
 <br/> This was the initial prototype that was built. Many more features and functionalities are added that are displayed in the Issues Section.
 <br/>
-### Technology Selection
+###Technology Selection<br/>
 **Plotting library selection** <br/>
 One of the major requirement of the project is that it should present good-looking as well as interactive plots that can be manipulated with the mouse (for example sensitive to hovering,zooming).So the choice of plotting library was really important task .Following are the different libraries I compared for plotting :  <br/>
 **[Pygal](http://pygal.org/en/stable)** : Python charting library  <br/>
