@@ -28,7 +28,7 @@ One of the major requirement of the project is that it should present good-looki
 <br/>
 
 Since the GUI is to be built on the top of the [Stingray library](https://github.com/StingraySoftware/stingray) and majority of the algorithms have been implemented in python programming language,so a plotting library based on python was most suitable for GUI.Keeping this in mind ,  **plotly** was selected as the plotting library.Plotly provides diverse range of features that satisfy the requirements of the project . <br/>
-Framework Selection <br/>
+**Framework Selection** <br/>
 **[Flask](http://flask.pocoo.org/)** : Light weight Python Framework.
 
 ### Current State of the project 
