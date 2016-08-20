@@ -3,8 +3,10 @@
 ### Abstract 
 This project involves building an integrated graphical environment for visual inspection filtering of time-series for astronomy. With the progress of data science industry, it is very crucial to have advances in data visualization tools. Most of the existing tools for data analysis lack in efficient data exploration due to lack of graphical user interface.Displaying data graphically in form of plots, helps in quickly viewing the most important aspects of the given data and helps in finding the patterns and trends hidden in the Data. Project involves performing series of operations on the data , and produce interactive plots out of it, for analysis.
 
-The project was started as a part of Google Summer of Code (GSoC-16) programme.
-
+The project was started as a part of Google Summer of Code (GSoC-16) programme.<br/>
+### Important Links 
+[Link to source code ](https://github.com/StingraySoftware/dave)<br/>
+[Link to commits](https://github.com/StingraySoftware/dave/commits/master?author=crystal95)
 ### Starting Point
 The project is done from scratch. There was no initial codebase for the project.The major challenge for starting the project was the choice of technologies that would best suit the required functionality. The initial phases of the project involved prototyping and selection of appropriate technologies. Different prototypes were developed and the final technologies were selected .
 
@@ -46,9 +48,7 @@ The current state of the project is that we have a standalone application that o
 
 * Run the application  : <br/> `src/main/resources/bash/run_gui.bash`
 
-### Important Links 
-[Link to source code ](https://github.com/StingraySoftware/dave)<br/>
-[Link to commits](https://github.com/StingraySoftware/dave/commits/master?author=crystal95)
+
 ###  Issues Solved
 Following are the salient features that I implemented during the course of GSoC Programme. Majority of them are already complete and merged, while few of them needs further improvements. 
 
