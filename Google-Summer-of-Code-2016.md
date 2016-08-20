@@ -5,6 +5,34 @@ This project involves building an integrated graphical environment for visual in
 
 The project was done as a part of Google Summer of Code (GSoC) programme.
 
+### Starting Point
+The project is done from scratch. There was no initial codebase for the project. The initial phases of the project involved prototyping and selection of appropriate technologies.
+
+### Prototyping
+Initial prototype included the following functionalities.
+* Choosing Time Series file as the input.
+* Choosing the type of library for plotting the input like matplotlib or pygal etc.
+* Plotting graphs with external features like displaying information on hovering etc.
+* Clearing the graph.<br/>
+<br/> This was the initial prototype that was built. Many more features and functionalities are added that are displayed in the Issues Section.
+<br/>
+
+### Technology Selection
+Following are the different libraries I compared for plotting <br/>
+**Pygal** : Python charting library [Link] ( http://pygal.org/en/stable/)  <br/>
+**Plotly** : Analytics and data visualization tool [Link] ( https://plot.ly/python/) <br/>
+**Matplotlib** : Python plotting library [Link] (http://matplotlib.org/) <br/>
+**D3.js** : JavaScript library for visualizing data [Link] ( https://d3js.org/) <br/>
+**Highcharts** : Charting library in JavaScript [Link] (http://www.highcharts.com/) <br/>
+<br/>
+Framework Selection <br/>
+**Flask** : Light weight Python Framework.
+
+### Architecture
+**Front-End** : HTML, Javascript, Jquery <br/>
+**Back-End**  : Flask, Python <br/>
+**Plotting**  : Plotly library <br/>
+**Electron**  : For building a standalone application <br/>
 
 ### Installations 
 * Clone the project :<br/> `git clone https://github.com/StingraySoftware/dave`
