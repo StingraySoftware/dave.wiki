@@ -31,7 +31,7 @@ Since the GUI is to be built on the top of the [Stingray library](https://github
 **[Flask](http://flask.pocoo.org/)** : Light weight Python Framework.
 
 ### Current State of the project 
-The current state of the project is that we have a standalone application that opens in an electron window . It has various features that have been mentioned in the Issues section below . 
+The current state of the project is that we have a standalone application that opens in an electron window . It has various features that have been mentioned in the Issues section below .  
 
 **Architecture**<br>
 **Front-End** : HTML, Javascript, Jquery <br/>
