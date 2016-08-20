@@ -3,10 +3,10 @@
 ### Abstract 
 This project involves building an integrated graphical environment for visual inspection filtering of time-series for astronomy. With the progress of data science industry, it is very crucial to have advances in data visualization tools. Most of the existing tools for data analysis lack in efficient data exploration due to lack of graphical user interface.Displaying data graphically in form of plots, helps in quickly viewing the most important aspects of the given data and helps in finding the patterns and trends hidden in the Data. Project involves performing series of operations on the data , and produce interactive plots out of it, for analysis.
 
-The project was done as a part of Google Summer of Code (GSoC) programme.
+The project was started as a part of Google Summer of Code (GSoC) programme.
 
 ### Starting Point
-The project is done from scratch. There was no initial codebase for the project. The initial phases of the project involved prototyping and selection of appropriate technologies.
+The project is done from scratch. There was no initial codebase for the project.The major challenge for starting the project was the choice of technologies that would best suit the required functionality. The initial phases of the project involved prototyping and selection of appropriate technologies. Different prototypes were developed and the final technologies were selected .
 
 ### Prototyping
 Initial prototype included the following functionalities.
@@ -18,17 +18,23 @@ Initial prototype included the following functionalities.
 <br/>
 
 ### Technology Selection
-Following are the different libraries I compared for plotting <br/>
-**Pygal** : Python charting library [Link] ( http://pygal.org/en/stable/)  <br/>
-**Plotly** : Analytics and data visualization tool [Link] ( https://plot.ly/python/) <br/>
-**Matplotlib** : Python plotting library [Link] (http://matplotlib.org/) <br/>
-**D3.js** : JavaScript library for visualizing data [Link] ( https://d3js.org/) <br/>
-**Highcharts** : Charting library in JavaScript [Link] (http://www.highcharts.com/) <br/>
-<br/>
-Framework Selection <br/>
-**Flask** : Light weight Python Framework.
 
-### Architecture
+One of the major requirement of the project is that it should present good-looking as well as interactive plots that can be manipulated with the mouse (for example sensitive to hovering,zooming).So the choice of plotting library was really important task .Following are the different libraries I compared for plotting :  <br/>
+**[Pygal](http://pygal.org/en/stable)** : Python charting library  <br/>
+**[Plotly]( https://plot.ly/python/)** : Python analytics and data visualization library  <br/>
+**[Matplotlib](http://matplotlib.org/)** : Python plotting library  <br/>
+**[D3.js](https://d3js.org/)** : JavaScript library for visualizing data  <br/>
+**[Highcharts](http://www.highcharts.com/)** : Charting library in JavaScript<br/>
+<br/>
+
+Since the GUI is to be built on the top of the [Stingray library](https://github.com/StingraySoftware/stingray) and majority of the algorithms have been implemented in python programming language,so a plotting library based on python was most suitable for GUI.Keeping this in mind ,  **plotly** was selected as the plotting library.Plotly provides diverse range of features that satisfy the requirements of the project . <br/>
+Framework Selection <br/>
+**[Flask](http://flask.pocoo.org/)** : Light weight Python Framework.
+
+### Current State of the project 
+The current state of the project is that we have a standalone application that opens in an electron window . It has various features that have been mentioned in the Issues section below . 
+
+**Architecture**<br>
 **Front-End** : HTML, Javascript, Jquery <br/>
 **Back-End**  : Flask, Python <br/>
 **Plotting**  : Plotly library <br/>
