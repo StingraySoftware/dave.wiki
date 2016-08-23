@@ -85,5 +85,6 @@ Following are the salient features that I implemented during the course of GSoC 
 Taking part in GSoC and working on this project gave me tremendous learning opportunity and helped me to  expand my horizon. Thanks to GSoC and Timelab for giving me this amazing opportunity. Working on this project not only helped me to improve software development skills but also helped me in improving my work-management skills. The fact that my work will be used by great astronomers of the world, further motivates me to work harder on this project.
 
 ### Contributors 
-Danish Sodhi    dsodhi95@gmail.com <br/>
-Github          [crystal95](https://github.com/crystal95) <br/>
+Danish Sodhi   <br/>
+email  : dsodhi95@gmail.com <br/>
+Github : [crystal95](https://github.com/crystal95) <br/>
