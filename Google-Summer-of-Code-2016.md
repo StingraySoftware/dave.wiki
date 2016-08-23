@@ -86,5 +86,5 @@ Taking part in GSoC and working on this project gave me tremendous learning oppo
 
 ### Contributors 
 Danish Sodhi   <br/>
-email  : dsodhi95@gmail.com <br/>
+Email  : dsodhi95@gmail.com <br/>
 Github : [crystal95](https://github.com/crystal95) <br/>
